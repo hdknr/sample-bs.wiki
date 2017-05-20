@@ -19,3 +19,42 @@ $(document).ready(function(){
 });
 </script>
 ~~~
+
+~~~html
+<div id="add-buttons" class="btn-group hide" role="group" aria-label="Basic example">
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-header" aria-hidden="true"></i>
+  </button>
+
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-file-text-o" aria-hidden="true"></i>
+  </button>
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-map-marker" aria-hidden="true"></i>
+  </button>
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-link" aria-hidden="true"></i>
+  </button>
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-quote-right" aria-hidden="true"></i>
+  </button>
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-picture-o" aria-hidden="true"></i>
+  </button>
+
+</div>
+
+
+<div id="edit-buttons" class="btn-group hidden" role="group" aria-label="Basic example">
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-pencil-square-o" aria-hidden="true"></i>
+  </button>
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-trash-o" aria-hidden="true"></i>
+  </button>
+  <button type="button" class="btn btn-secondary">
+    <i class="fa fa-user-secret" aria-hidden="true"></i>
+  </button>
+
+</div>
+~~~
