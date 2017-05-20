@@ -1,5 +1,7 @@
 Welcome to the sample-bs wiki!
 
+- [popover](popover)
+
 ## Themes
 
 - https://startbootstrap.com/
