@@ -58,3 +58,19 @@ $(document).ready(function(){
 
 </div>
 ~~~
+
+## 幅
+
+~~~javascript
+    $("button.command").map(function(){
+        var opt = {
+            animation: true,
+            placement : 'left', html : true,
+            content : $($(this).attr('command')).html() ,
+            trigger: 'focus'};
+        $(this).popover(opt).on("show.bs.popover", function(){
+             $(this).data("bs.popover").tip().css(
+                {"width": "400px"});
+        });
+    });
+~~~
