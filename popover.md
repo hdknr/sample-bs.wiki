@@ -74,3 +74,19 @@ $(document).ready(function(){
         });
     });
 ~~~
+
+## popover のトリガーが動的にDOMに追加される場合
+
+- 大外の要素(`#main`)に対して`button.command` からプロパゲートした `click` をトリガーにする
+- popover をつくり、 onで `show.bs.popover` のイベントハンドラを追加してから `show` させる
+~~~javascript
+    $("#main").on({
+      'click': function(){
+        var opt = {
+            animation: true, placement: 'left', html : true, trigger: 'focus',
+            content : $($(this).attr('command')).html() };
+         $(this).popover(opt).on("show.bs.popover", function(){
+              $(this).data("bs.popover").tip().css( {"width": "400px"});
+         }).popover('show');
+       }}, "button.command");
+~~~
