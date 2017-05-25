@@ -90,3 +90,42 @@ $(document).ready(function(){
          }).popover('show');
        }}, "button.command");
 ~~~
+
+## 条件によってpopoverの内容を変更する
+
+- 例: 先頭のブロックだったら不要なメニューを消す
+
+~~~javascript
+
+    $("#main").on({
+      'click': function(){
+         var width = "400px";
+         var menu = $(this).attr('menu');　　// <button class='command' menu='#command-menu' ....>
+
+         var block = $(this).closest('.element-block'); // ポップオーバーのボタンを含むブロックが複数あります
+         var index = $(".element-block").index(block);  // 自分のブロックの並び順を取得
+
+　　　　　// ポップオーバーのメニューを修正
+         $(menu).children("button").css('display', 'inline');
+         if (index == 0){
+            $(menu).children("button.not-first").css('display', 'none');　// 先頭だったら不要なボタンを隠す
+         }
+         var content = $(menu).html();  // HTML として取得
+
+         if( $(this).data('bs.popover')){
+            // すでに popover があったら content を変更する
+            $(this).data('bs.popover').options.content = content;
+            $(this).popover('show');
+         } else {
+　　　　　　 var opt = {
+               animation: true, placement: 'left', html : true, trigger: 'focus', content : content} ;
+
+            $(this).popover(opt).on({
+              "show.bs.popover": function(){
+                var tip = $(this).data("bs.popover").tip();
+                tip.css({"width": width});
+              }
+           }).popover('show');
+         }
+       }}, "button.command");
+~~~
