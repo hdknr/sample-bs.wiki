@@ -1,6 +1,7 @@
 Welcome to the sample-bs wiki!
 
 - [popover](popover)
+- [modal](modal)
 
 ## Themes
 
