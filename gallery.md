@@ -8,3 +8,8 @@
 ## Blueimp Gallery
 
 - https://blueimp.github.io/Gallery/
+
+
+## Image Picker
+
+- https://rvera.github.io/image-picker/
