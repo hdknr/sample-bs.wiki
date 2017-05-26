@@ -3,7 +3,7 @@
 - http://sachinchoolur.github.io/lightslider/
 - https://jsfiddle.net/sachin377/2patspw2/
 - http://www.webdesignleaves.com/wp/jquery/1373/
-- [master e1bc4bf] gallery: lightSlider のサンプル
+-  [gallery: lightSlider のサンプル](https://github.com/hdknr/sample-bs/commit/e1bc4bf7d12f399d4dbdc929bbba4ab163ba8061)
 
 
 
