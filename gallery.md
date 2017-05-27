@@ -19,3 +19,4 @@
 ## Bootstrap Carousel
 
 - http://mizukazu.minibird.jp/bootstrap-carousel/
+- https://bootsnipp.com/tags/carousel
