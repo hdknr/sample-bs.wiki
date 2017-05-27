@@ -15,3 +15,7 @@
 ## Image Picker
 
 - https://rvera.github.io/image-picker/
+
+## Bootstrap Carousel
+
+- http://mizukazu.minibird.jp/bootstrap-carousel/
