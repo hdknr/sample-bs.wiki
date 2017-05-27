@@ -42,3 +42,7 @@
 ## donkeyGallery
 
 - http://factory.brainleaf.eu/donkeyGallery/
+
+## jGallery
+
+- https://github.com/jakubkowalczyk-pl/jgallery
