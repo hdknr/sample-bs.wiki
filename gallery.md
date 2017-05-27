@@ -27,3 +27,7 @@
 ## FTG: final-tiles-gallery
 
 - https://www.final-tiles-gallery.com/
+
+## infinite-scroll
+
+- https://github.com/infinite-scroll/infinite-scroll/blob/master/Readme.md
