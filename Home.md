@@ -6,6 +6,7 @@ Welcome to the sample-bs wiki!
 ## Solution
 
 - [gallery](gallery)
+- [tree](tree)
 
 ## Themes
 
